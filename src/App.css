@@ -1,38 +1,134 @@
-.App {
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #d8f3dc, #b7e4c7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 760px;
+}
+
+h1 {
+  text-align: center;
+  color: #1b5e20;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card h2 {
+  color: #1b5e20;
+  margin-bottom: 16px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.control-grid {
   display: flex;
   flex-direction: column;
   align-items: center;
+  gap: 14px;
+}
+
+.middle-row,
+.pump-row,
+.voice-row {
+  display: flex;
+  gap: 14px;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: none;
+  border-radius: 12px;
   color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  min-width: 120px;
+  height: 56px;
+  transition: transform 0.15s ease, opacity 0.15s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.btn:hover {
+  transform: scale(1.04);
+  opacity: 0.95;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.forward,
+.back {
+  background: #2e7d32;
+}
+
+.left,
+.right {
+  background: #1565c0;
+}
+
+.stop {
+  background: #c62828;
+}
+
+.pump-on {
+  background: #00897b;
+}
+
+.pump-off {
+  background: #ef6c00;
+}
+
+.auto {
+  background: #6a1b9a;
+}
+
+.voice {
+  background: #7b1fa2;
+}
+
+.stop-voice {
+  background: #5d4037;
+}
+
+.status-card p,
+.voice-info p {
+  font-size: 17px;
+  margin: 8px 0;
+  color: #222;
+}
+
+.voice-info {
+  background: #f7f7f7;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.firebase-msg {
+  margin-top: 14px;
+  text-align: center;
+  color: #555;
+  font-weight: bold;
 }
